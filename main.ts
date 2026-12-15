@@ -23,6 +23,7 @@ function checkExcuse(text: string): void {
   }
 }
 
+// Send only the checked version; the towel story needs no sequel.
 checkExcuse(excuseLine);
 
 // The grader reads entry.txt from the output directory it names.
